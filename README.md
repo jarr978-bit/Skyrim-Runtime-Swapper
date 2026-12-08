@@ -1,5 +1,7 @@
 # Skyrim Runtime Swapper
 
+[Vortex-Kurzanleitung auf Deutsch](VORTEX-KURZANLEITUNG-DE.md)
+
 Run Skyrim mod setups for **1.6.640**, **1.6.1170**, or **1.5.97** through the existing `skse64_loader.exe`. SRS switches the required files before SKSE checks the game version.
 
 Current version: **1.3.2** · [Changelog](CHANGELOG.md) · [User documentation](https://moddingforge.com/docs/skyrim-runtime-swapper) · [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/189855)
